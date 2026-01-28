@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+<div class="app">
+  <header>
+    <h1>Currency Converter</h1>
+    <p>Real-time exchange rates</p>
+    <button id="themeToggle">🌙</button>
+  </header>
+  <div class="card">
+    <!-- From -->
+    <label>From</label>
+    <div class="row">
+      <input type="number" id="amount" value="1" />
+      <select id="fromCurrency"></select>
+    </div>
+    <!-- Swap -->
+    <div class="swap">
+      <button id="swapBtn">🔄</button>
+    </div>
+    <!--Refresh-->
+    <div class="Refresh"
+    <button id="RefreshBtn"></button>
+    </div>
+    <!-- To -->
+    <label>To</label>
+    <div class="row">
+      <input type="text" id="result" readonly />
+      <select id="toCurrency"></select>
+    </div>
+    <div id="rateInfo" class="rate"></div>
+  </div>
+  <footer>
+    <span id="lastUpdated">Loading...</span>
+    <button id="refreshBtn">⟳ Refresh</button>
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+

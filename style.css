@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.3s;
+}
+body.dark {
+  background: #040404;
+  color: white;
+}
+body.light {
+  background: #f1f5f9;
+  color: #111;
+}
+.app {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header button {
+  border: none;
+  background: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 16px;
+  margin: 20px 0;
+}
+
+body.light .card {
+  background: white;
+}
+
+label {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin: 8px 0 16px;
+}
+
+input, select {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+}
+
+.swap {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+.swap button {
+  padding: 10px 14px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.rate {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+footer button {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  background: #22c55e;
+  color: white;
+}
+
+footer button:hover {
+  opacity: 0.9;
+}
